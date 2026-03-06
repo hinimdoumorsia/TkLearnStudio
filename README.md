@@ -878,4 +878,4 @@ Pour la réalisation de vos projets intégrant des technologies avancées, des m
 ---
 
 *TkLearn Studio — Principe de responsabilité unique (SRP) · Chaque module est indépendant et testable séparément.*  
-*Pr. Brahim BAKKAS · Interface Graphique Desktop · Mars 2026*
+*·Interface Graphique Desktop · Mars 2026*
