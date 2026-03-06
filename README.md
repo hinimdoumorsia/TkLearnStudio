@@ -1,11 +1,22 @@
 # 🖥 TkLearn Studio v1.0
 
 > **Environnement interactif d'apprentissage Tkinter**  
-> Auteur : **Pr. Brahim BAKKAS** · Interface Graphique Desktop · Mars 2026
+> Auteur : **<span style="color:#2563eb">Pr. Brahim BAKKAS</span>** · Interface Graphique Desktop · Mars 2026
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tkinter-8.6-2563EB?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/ttk-Themed_Widgets-16A34A?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Architecture-MVC-7C3AED?logoColor=white" />
+  <img src="https://img.shields.io/badge/Sandbox-AST_S%C3%A9curis%C3%A9-EA580C?logo=shield&logoColor=white" />
+  <img src="https://img.shields.io/badge/Le%C3%A7ons-10_embarqu%C3%A9es-0F766E?logoColor=white" />
+  <img src="https://img.shields.io/badge/D%C3%A9pendances_externes-0-4ADE80?logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-22C55E?logoColor=white" />
+</p>
 
 ---
 
-## 📋 Table des Matières
+## <span style="color:#2563eb">📋 Table des Matières</span>
 
 1. [Présentation du Projet](#1-présentation-du-projet)
 2. [Architecture MVC](#2-architecture-mvc)
@@ -21,9 +32,9 @@
 
 ---
 
-## 1. Présentation du Projet
+## <span style="color:#2563eb">1. Présentation du Projet</span>
 
-**TkLearn Studio** est un environnement interactif d'apprentissage Tkinter développé en Python 3.x. Il permet aux étudiants d'écrire, tester et visualiser du code d'interface graphique en temps réel, sans configuration préalable.
+**<span style="color:#2563eb">TkLearn Studio</span>** est un environnement interactif d'apprentissage Tkinter développé en Python 3.x. Il permet aux étudiants d'écrire, tester et visualiser du code d'interface graphique en temps réel, sans configuration préalable.
 
 L'interface est divisée en trois zones principales :
 
@@ -31,7 +42,7 @@ L'interface est divisée en trois zones principales :
 - **Zone droite** — Prévisualisation en direct du rendu graphique
 - **Zone basse** — Console de logs horodatée multi-niveaux
 
-### Objectifs pédagogiques
+### <span style="color:#3b82f6">Objectifs pédagogiques</span>
 
 | Objectif | Description |
 |---|---|
@@ -41,7 +52,7 @@ L'interface est divisée en trois zones principales :
 | 📚 Suivre des leçons | Charger 10 leçons progressives : Label, Bouton, Entry, formulaires, Canvas, ttk |
 | 🔒 Sécurité sandbox | Le code est validé et exécuté dans un namespace contrôlé sans accès système |
 
-### Technologies utilisées
+### <span style="color:#3b82f6">Technologies utilisées</span>
 
 | Technologie | Version | Rôle |
 |---|---|---|
@@ -55,7 +66,7 @@ L'interface est divisée en trois zones principales :
 
 ---
 
-## 2. Architecture MVC
+## <span style="color:#2563eb">2. Architecture MVC</span>
 
 Le projet respecte le **principe de responsabilité unique (SRP)** : chaque module a un rôle bien défini. Le contrôleur orchestre les échanges entre le modèle et la vue sans couplage fort.
 
@@ -84,7 +95,7 @@ Le projet respecte le **principe de responsabilité unique (SRP)** : chaque modu
      └──────────────────────┘   └────────────────────────────┘
 ```
 
-### Tableau des responsabilités MVC
+### <span style="color:#3b82f6">Tableau des responsabilités MVC</span>
 
 | Couche | Fichier | Responsabilité |
 |---|---|---|
@@ -100,7 +111,7 @@ Le projet respecte le **principe de responsabilité unique (SRP)** : chaque modu
 
 ---
 
-## 3. Structure des Fichiers
+## <span style="color:#2563eb">3. Structure des Fichiers</span>
 
 ```
 TkLearnStudio/
@@ -125,7 +136,7 @@ TkLearnStudio/
         └── security.py        ← Validation AST + namespace sécurisé
 ```
 
-### Description des fichiers
+### <span style="color:#3b82f6">Description des fichiers</span>
 
 | Fichier | Taille estimée | Rôle principal |
 |---|---|---|
@@ -141,9 +152,9 @@ TkLearnStudio/
 
 ---
 
-## 4. Modules & Responsabilités
+## <span style="color:#2563eb">4. Modules & Responsabilités</span>
 
-### `main.py` — Contrôleur Principal
+### <span style="color:#3b82f6">`main.py` — Contrôleur Principal</span>
 
 | Méthode | Description |
 |---|---|
@@ -159,7 +170,7 @@ TkLearnStudio/
 | `_show_shortcuts()` | Affiche `messagebox` avec tous les raccourcis |
 | `_show_about()` | Affiche les informations de l'application |
 
-### `editor.py` — Zone d'Édition
+### <span style="color:#3b82f6">`editor.py` — Zone d'Édition</span>
 
 | Composant | Widget Tkinter | Fonctionnalité |
 |---|---|---|
@@ -184,7 +195,7 @@ TkLearnStudio/
 | `tkwidget` | `#38bdf8` (bleu clair) | `tk`, `ttk`, `Label`, `Button`, `root`, `END`... |
 | `builtin` | `#34d399` (vert menthe) | `len`, `range`, `print`, `str`, `int`... |
 
-### `preview.py` — Zone de Prévisualisation
+### <span style="color:#3b82f6">`preview.py` — Zone de Prévisualisation</span>
 
 | Méthode | Description |
 |---|---|
@@ -196,7 +207,7 @@ TkLearnStudio/
 | `set_success_callback(cb)` | Injecte la fonction `console.show_success` depuis le contrôleur |
 | `set_info_callback(cb)` | Injecte la fonction `console.show_info` pour les messages d'adaptation |
 
-### `security.py` — Module de Sécurité
+### <span style="color:#3b82f6">`security.py` — Module de Sécurité</span>
 
 | Composant | Rôle |
 |---|---|
@@ -210,7 +221,7 @@ TkLearnStudio/
 
 ---
 
-## 5. Widgets Tkinter Utilisés
+## <span style="color:#2563eb">5. Widgets Tkinter Utilisés</span>
 
 | Widget | Module | Fichier | Rôle dans l'application |
 |---|---|---|---|
@@ -230,11 +241,11 @@ TkLearnStudio/
 
 ---
 
-## 6. Sécurité & Sandbox
+## <span style="color:#2563eb">6. Sécurité & Sandbox</span>
 
 TkLearn Studio implémente un **système de sandbox à 3 niveaux** pour protéger la machine hôte lors de l'exécution du code étudiant.
 
-### Niveau 1 — Analyse Statique par Regex (pré-filtrage rapide)
+### <span style="color:#3b82f6">Niveau 1 — Analyse Statique par Regex (pré-filtrage rapide)</span>
 
 | Pattern bloqué | Exemple de code dangereux intercepté |
 |---|---|
@@ -246,7 +257,7 @@ TkLearn Studio implémente un **système de sandbox à 3 niveaux** pour protége
 | `__import__` | `__import__('os').system('whoami')` |
 | `__subclasses__` | `object.__subclasses__()[59]()._module.__builtins__` |
 
-### Niveau 2 — Analyse AST (arbre syntaxique abstrait)
+### <span style="color:#3b82f6">Niveau 2 — Analyse AST (arbre syntaxique abstrait)</span>
 
 L'AST Python est parcouru nœud par nœud **avant toute exécution**. Les vérifications portent sur :
 
@@ -264,7 +275,7 @@ ftplib · smtplib · importlib · pickle · shelve · marshal
 ctypes · cffi · threading · multiprocessing
 ```
 
-### Niveau 3 — Namespace Restreint (exécution)
+### <span style="color:#3b82f6">Niveau 3 — Namespace Restreint (exécution)</span>
 
 ```python
 exec_globals = {
@@ -290,7 +301,7 @@ exec_globals = {
 | `math` / `random` | Modules stdlib originaux | Utilitaires mathématiques et génération aléatoire |
 | `re` / `datetime` | Modules stdlib originaux | Expressions régulières et manipulation de dates |
 
-### Adaptateur de code automatique
+### <span style="color:#3b82f6">Adaptateur de code automatique</span>
 
 TkLearn Studio inclut un **adaptateur automatique** qui convertit le code Tkinter standard avant validation :
 
@@ -307,7 +318,7 @@ TkLearn Studio inclut un **adaptateur automatique** qui convertit le code Tkinte
 
 ---
 
-## 7. Catalogue des Leçons
+## <span style="color:#2563eb">7. Catalogue des Leçons</span>
 
 10 leçons progressives sont embarquées directement dans `lesson_loader.py` — aucun fichier externe requis.
 
@@ -326,7 +337,7 @@ TkLearn Studio inclut un **adaptateur automatique** qui convertit le code Tkinte
 
 ---
 
-## 8. Flux d'Exécution — F5
+## <span style="color:#2563eb">8. Flux d'Exécution — F5</span>
 
 Voici le pipeline complet déclenché par l'appui sur **F5** :
 
@@ -375,7 +386,7 @@ Voici le pipeline complet déclenché par l'appui sur **F5** :
   + conseil 💡
 ```
 
-### Détail des transformations de l'adaptateur
+### <span style="color:#3b82f6">Détail des transformations de l'adaptateur</span>
 
 ```python
 # Code étudiant saisi :
@@ -395,7 +406,7 @@ label.pack()
 
 ---
 
-## 9. Raccourcis Clavier
+## <span style="color:#2563eb">9. Raccourcis Clavier</span>
 
 | Raccourci | Action | Méthode appelée |
 |---|---|---|
@@ -413,9 +424,9 @@ label.pack()
 
 ---
 
-## 10. Installation & Lancement
+## <span style="color:#2563eb">10. Installation & Lancement</span>
 
-### Prérequis
+### <span style="color:#3b82f6">Prérequis</span>
 
 | Élément | Version minimale | Vérification | Remarque |
 |---|---|---|---|
@@ -424,7 +435,7 @@ label.pack()
 | pip | — | — | **Aucun `pip install` nécessaire** |
 | Réseau | — | — | **Aucune connexion requise** |
 
-### Installation de Tkinter par OS
+### <span style="color:#3b82f6">Installation de Tkinter par OS</span>
 
 | Système d'exploitation | Commande |
 |---|---|
@@ -434,7 +445,7 @@ label.pack()
 | **macOS (Homebrew)** | `brew install python-tk@3.13` |
 | **macOS (python.org)** | Inclus automatiquement — aucune action requise |
 
-### Lancement
+### <span style="color:#3b82f6">Lancement</span>
 
 ```bash
 # 1. Décompresser l'archive
@@ -450,7 +461,7 @@ python main.py
 python3 main.py
 ```
 
-### Validation de la syntaxe (optionnel)
+### <span style="color:#3b82f6">Validation de la syntaxe (optionnel)</span>
 
 ```bash
 # Vérifier tous les modules avant lancement
@@ -467,9 +478,9 @@ python -m py_compile main.py
 
 ---
 
-## 11. Feuille de Route
+## <span style="color:#2563eb">11. Feuille de Route</span>
 
-### Améliorations planifiées
+### <span style="color:#3b82f6">Améliorations planifiées</span>
 
 | Priorité | Fonctionnalité | Description technique |
 |---|---|---|
@@ -482,7 +493,7 @@ python -m py_compile main.py
 | 🟢 Basse | Export PDF | Capture du `render_area` + code via `reportlab` ou `fpdf2` |
 | 🟢 Basse | Multi-onglets | `ttk.Notebook` dans la zone éditeur pour plusieurs fichiers |
 
-### Points d'amélioration identifiés
+### <span style="color:#3b82f6">Points d'amélioration identifiés</span>
 
 | Limitation actuelle | Solution envisagée |
 |---|---|
@@ -493,7 +504,7 @@ python -m py_compile main.py
 
 ---
 
-## Récapitulatif technique
+## <span style="color:#2563eb">Récapitulatif technique</span>
 
 | Critère | Valeur |
 |---|---|
@@ -507,6 +518,362 @@ python -m py_compile main.py
 | Fonctions builtins exposées | 30 (liste blanche minimale) |
 | Raccourcis clavier | 11 |
 | Widgets Tkinter utilisés | 13 types différents |
+
+---
+
+## <span style="color:#2563eb">👥 Contributeurs</span>
+
+| Rôle | Nom | Contact |
+|---|---|---|
+| 👨‍🏫 Encadrant & Concepteur | **<span style="color:#2563eb">Pr. Brahim BAKKAS</span>** | — |
+| 👨‍💻 Développeur & Intégrateur | **<span style="color:#2563eb">HINIMDOU MORSIA GUITDAM</span>** | [hinimdoumorsia@gmail.com](mailto:hinimdoumorsia@gmail.com) |
+
+---
+
+## <span style="color:#2563eb">🚀 Guide de Fork & Contribution — De Zéro à l'Exécution</span>
+
+Ce guide est destiné à toute personne souhaitant **forker, cloner, modifier ou contribuer** au projet TkLearn Studio. Il couvre l'environnement complet, les étapes d'installation, la structure du code et les bonnes pratiques de contribution.
+
+### <span style="color:#3b82f6">Étape 1 — Prérequis système</span>
+
+Avant tout, vérifiez que votre machine dispose des éléments suivants :
+
+#### 1.1 Python 3.10 ou supérieur
+
+```bash
+# Vérifier la version installée
+python --version
+# ou
+python3 --version
+```
+
+Si Python n'est pas installé :
+
+| OS | Méthode d'installation |
+|---|---|
+| **Windows** | Télécharger depuis [python.org](https://www.python.org/downloads/) — cocher *"Add Python to PATH"* |
+| **Ubuntu / Debian** | `sudo apt update && sudo apt install python3 python3-pip` |
+| **Fedora / RHEL** | `sudo dnf install python3` |
+| **macOS** | `brew install python@3.13` ou [python.org](https://www.python.org/downloads/) |
+
+#### 1.2 Tkinter (bibliothèque GUI)
+
+```bash
+# Tester si Tkinter est disponible
+python -c "import tkinter; print('Tkinter OK :', tkinter.TkVersion)"
+```
+
+Si la commande retourne une erreur :
+
+```bash
+# Ubuntu / Debian
+sudo apt install python3-tk
+
+# Fedora / RHEL
+sudo dnf install python3-tkinter
+
+# macOS
+brew install python-tk@3.13
+```
+
+> ✅ **Windows** : Tkinter est inclus automatiquement avec Python depuis [python.org](https://python.org). Aucune action requise.
+
+#### 1.3 Git (pour cloner/forker)
+
+```bash
+# Vérifier Git
+git --version
+
+# Installer si absent
+# Ubuntu/Debian :
+sudo apt install git
+
+# macOS :
+brew install git
+
+# Windows : https://git-scm.com/download/win
+```
+
+---
+
+### <span style="color:#3b82f6">Étape 2 — Forker et Cloner le Projet</span>
+
+#### 2.1 Forker sur GitHub
+
+1. Rendez-vous sur la page GitHub du projet
+2. Cliquez sur le bouton **Fork** en haut à droite
+3. Sélectionnez votre compte — le fork est créé dans votre espace
+
+#### 2.2 Cloner votre fork en local
+
+```bash
+# Remplacez VOTRE_USERNAME par votre nom d'utilisateur GitHub
+git clone https://github.com/VOTRE_USERNAME/TkLearnStudio.git
+
+# Se déplacer dans le dossier
+cd TkLearnStudio
+```
+
+#### 2.3 Ajouter le dépôt original comme remote (pour rester synchronisé)
+
+```bash
+git remote add upstream https://github.com/DEPOT_ORIGINAL/TkLearnStudio.git
+
+# Vérifier les remotes
+git remote -v
+# origin    https://github.com/VOTRE_USERNAME/TkLearnStudio.git (fetch)
+# upstream  https://github.com/DEPOT_ORIGINAL/TkLearnStudio.git (fetch)
+```
+
+---
+
+### <span style="color:#3b82f6">Étape 3 — Structure du projet à connaître</span>
+
+Avant de modifier quoi que ce soit, familiarisez-vous avec la structure :
+
+```
+TkLearnStudio/
+├── main.py               ← POINT D'ENTRÉE — Ne modifier que si vous changez le layout global
+├── README.md
+├── lessons/              ← Ajoutez vos leçons externes ici (futur)
+└── src/
+    ├── ui/
+    │   ├── editor.py     ← Modifier ici pour changer l'éditeur de code
+    │   ├── preview.py    ← Modifier ici pour changer l'exécution/rendu
+    │   ├── console.py    ← Modifier ici pour changer les logs
+    │   └── menus.py      ← Modifier ici pour ajouter des menus
+    ├── core/
+    │   ├── lesson_loader.py  ← AJOUTER VOS LEÇONS ICI
+    │   └── file_manager.py   ← Gestion fichiers
+    └── utils/
+        ├── constants.py      ← COULEURS, POLICES, CONFIG — Personnaliser ici
+        └── security.py       ← SÉCURITÉ — Modifier avec précaution
+```
+
+#### Règle d'or : quel fichier modifier selon votre besoin ?
+
+| Besoin | Fichier à modifier |
+|---|---|
+| Changer les couleurs ou polices | `src/utils/constants.py` |
+| Ajouter une nouvelle leçon | `src/core/lesson_loader.py` |
+| Modifier la coloration syntaxique | `src/ui/editor.py` |
+| Changer le comportement d'exécution | `src/ui/preview.py` |
+| Ajouter un menu ou un bouton | `src/ui/menus.py` + `main.py` |
+| Autoriser un nouveau module dans exec() | `src/utils/security.py` + `src/utils/constants.py` |
+| Modifier la mise en page globale | `main.py` |
+
+---
+
+### <span style="color:#3b82f6">Étape 4 — Lancer le projet</span>
+
+```bash
+# Depuis le dossier TkLearnStudio/
+python main.py
+```
+
+L'application doit s'ouvrir avec :
+- L'éditeur de code à gauche avec le code de démarrage
+- La zone de prévisualisation à droite (message de bienvenue)
+- La console en bas avec les messages d'initialisation
+
+#### Vérification rapide de tous les modules
+
+```bash
+# Valider la syntaxe de chaque module avant de lancer
+python -m py_compile src/utils/constants.py   && echo "constants   OK"
+python -m py_compile src/utils/security.py    && echo "security    OK"
+python -m py_compile src/core/lesson_loader.py && echo "lessons     OK"
+python -m py_compile src/core/file_manager.py  && echo "file_mgr    OK"
+python -m py_compile src/ui/editor.py          && echo "editor      OK"
+python -m py_compile src/ui/preview.py         && echo "preview     OK"
+python -m py_compile src/ui/console.py         && echo "console     OK"
+python -m py_compile src/ui/menus.py           && echo "menus       OK"
+python -m py_compile main.py                   && echo "main        OK"
+```
+
+Tous les modules doivent afficher `OK`. Si une erreur apparaît, elle indiquera le fichier et la ligne concernée.
+
+---
+
+### <span style="color:#3b82f6">Étape 5 — Ajouter une nouvelle leçon</span>
+
+C'est la contribution la plus fréquente. Voici comment faire correctement :
+
+#### 5.1 Ouvrir `src/core/lesson_loader.py`
+
+Ajoutez votre leçon dans les deux dictionnaires :
+
+```python
+# 1. Déclarer la leçon dans LESSONS (catalogue affiché dans l'UI)
+LESSONS = [
+    # ... leçons existantes ...
+    {"name": "11 — Ma nouvelle leçon",  "file": "lesson_11_ma_lecon.py"},
+]
+
+# 2. Ajouter le contenu dans LESSON_CONTENTS
+LESSON_CONTENTS = {
+    # ... contenus existants ...
+
+    "lesson_11_ma_lecon.py": '''\
+# Leçon 11 — Titre de ma leçon
+# Description de ce que fait cette leçon.
+# 'root' est déjà fourni — ne pas utiliser tk.Tk() ni mainloop()
+
+label = tk.Label(root,
+    text="Ma nouvelle leçon !",
+    font=("Helvetica", 14),
+    fg="#1e40af"
+)
+label.pack(pady=20)
+''',
+}
+```
+
+#### 5.2 Règles à respecter pour une leçon
+
+| Règle | Raison |
+|---|---|
+| Ne jamais utiliser `tk.Tk()` | `root` est déjà fourni par le système |
+| Ne jamais appeler `mainloop()` | La boucle est gérée par TkLearn Studio |
+| Utiliser `root` comme parent de tous les widgets | Obligatoire pour l'affichage dans la zone de prévisualisation |
+| Commenter chaque widget et concept | But pédagogique — les commentaires guident l'étudiant |
+| Tester avec F5 avant de soumettre | Vérifier que le rendu s'affiche correctement |
+
+---
+
+### <span style="color:#3b82f6">Étape 6 — Modifier les couleurs et le thème</span>
+
+Toutes les couleurs sont centralisées dans `src/utils/constants.py` :
+
+```python
+# Exemple : changer la couleur d'accentuation principale
+COLOR_ACCENT_BLUE   = "2563eb"   # ← Remplacez par votre couleur hex
+
+# Changer la police de l'éditeur
+FONT_EDITOR = ("Fira Code", 11)  # ← Police monospace de votre choix
+
+# Changer les couleurs de la coloration syntaxique
+SYN_KEYWORD   = "#60a5fa"   # mots-clés Python
+SYN_STRING    = "#86efac"   # chaînes de caractères
+SYN_COMMENT   = "#64748b"   # commentaires
+```
+
+---
+
+### <span style="color:#3b82f6">Étape 7 — Bonnes pratiques de contribution</span>
+
+#### 7.1 Créer une branche pour chaque modification
+
+```bash
+# Créer et basculer sur une nouvelle branche
+git checkout -b feature/ma-nouvelle-fonctionnalite
+
+# Exemples de noms de branches
+git checkout -b feature/lecon-11-canvas-avance
+git checkout -b fix/coloration-syntaxique-fstring
+git checkout -b theme/mode-sombre
+```
+
+#### 7.2 Commiter avec des messages clairs
+
+```bash
+git add .
+git commit -m "feat: ajoute leçon 11 sur les animations Canvas"
+git commit -m "fix: corrige la coloration des f-strings dans editor.py"
+git commit -m "style: ajoute thème sombre dans constants.py"
+```
+
+**Convention de messages de commit :**
+
+| Préfixe | Usage |
+|---|---|
+| `feat:` | Nouvelle fonctionnalité |
+| `fix:` | Correction de bug |
+| `style:` | Changement visuel / thème |
+| `docs:` | Modification de la documentation |
+| `refactor:` | Refactorisation sans changement de comportement |
+| `test:` | Ajout ou modification de tests |
+
+#### 7.3 Pousser et ouvrir une Pull Request
+
+```bash
+# Pousser votre branche
+git push origin feature/ma-nouvelle-fonctionnalite
+```
+
+Ensuite sur GitHub :
+1. Cliquez sur **"Compare & pull request"**
+2. Décrivez vos modifications
+3. Soumettez la PR pour revue
+
+#### 7.4 Rester synchronisé avec le dépôt original
+
+```bash
+# Récupérer les dernières modifications du dépôt original
+git fetch upstream
+git checkout main
+git merge upstream/main
+git push origin main
+```
+
+---
+
+### <span style="color:#3b82f6">Étape 8 — Résolution des problèmes fréquents</span>
+
+| Problème | Cause probable | Solution |
+|---|---|---|
+| `ModuleNotFoundError: No module named 'tkinter'` | Tkinter non installé | `sudo apt install python3-tk` (Linux) |
+| `ImportError: __import__ not found` | Code utilise `import` interdit dans exec() | Utiliser uniquement les modules autorisés |
+| `RuntimeError: Dans TkLearn Studio, 'root' est déjà fourni` | Code utilise `tk.Tk()` | Supprimer `tk.Tk()` et utiliser `root` directement |
+| La prévisualisation reste vide | Widgets non attachés à `root` | Vérifier que tous les widgets ont `root` comme parent |
+| `SyntaxError` dans la console | Erreur de syntaxe dans le code étudiant | Corriger la ligne indiquée dans le traceback |
+| Fenêtre qui s'ouvre en dehors de l'app | Code utilise `tk.Tk()` ou `Toplevel()` sans parent | L'adaptateur automatique corrige `tk.Tk()` mais pas `Toplevel()` |
+| Coloration syntaxique absente | `edit_modified` non déclenché | Appuyer sur une touche pour forcer le rafraîchissement |
+
+---
+
+### <span style="color:#3b82f6">Récapitulatif du guide de fork</span>
+
+```
+1. Installer Python 3.10+ et Tkinter
+        ↓
+2. Forker le dépôt sur GitHub
+        ↓
+3. Cloner en local avec git clone
+        ↓
+4. Valider les modules avec py_compile
+        ↓
+5. Lancer avec python main.py
+        ↓
+6. Créer une branche git checkout -b feature/...
+        ↓
+7. Modifier le code (leçon, thème, fonctionnalité)
+        ↓
+8. Tester avec F5 dans l'application
+        ↓
+9. Commiter et pousser
+        ↓
+10. Ouvrir une Pull Request sur GitHub
+```
+
+---
+
+## <span style="color:#2563eb">📬 Contact</span>
+
+Pour la réalisation de vos projets intégrant des technologies avancées, des modèles conçus sur mesure et des infrastructures d'intelligence artificielle complètes, veuillez me contacter à travers le site suivant ou mon portfolio :
+
+<p align="center">
+  <a href="https://site-web-nodemailer.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-%F0%9F%8C�_Voir_mon_portfolio-2563EB?style=for-the-badge&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:hinimdoumorsia@gmail.com">
+    <img src="https://img.shields.io/badge/Email-hinimdoumorsia%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+> **<span style="color:#2563eb">HINIMDOU MORSIA GUITDAM</span>** — Développeur & Intégrateur  
+> Spécialisé en Python, interfaces graphiques desktop, architectures MVC et systèmes d'intelligence artificielle.
 
 ---
 
